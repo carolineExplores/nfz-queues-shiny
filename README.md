@@ -21,7 +21,7 @@ Portfolio application built in **R and Shiny** on top of the open Polish Nationa
 └── data/
     ├── voivodeships.rds  # voivodeship boundaries (TERYT)
     └── nfz_cache.rds     # local cache (optional, depending on file size)
-
+```
 ## Data Updates & Local Run
 Install required packages: shiny, bslib, dplyr, tibble, plotly, DT, leaflet, sf.
 
