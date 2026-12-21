@@ -32,6 +32,6 @@ shiny::runApp()
 Refreshing data: the sidebar button is intended for quick single-query fetches (capped by page limit); full multi-specialty backfills should be run in the R console via update_nfz_cache_multi().
 
 ## Methodological Limitations
-- **The NFZ endpoint requires paginated requests with a fixed record cap (limit = 20).
-- **Raw waiting-time figures are not demographically standardized (e.g., by population size or age structure).
-- **On shinyapps.io, local writes to the cache file do not persist across container restarts.
+- The NFZ endpoint requires paginated requests with a fixed record cap (limit = 20).
+- Raw waiting-time figures are not demographically standardized (e.g., by population size or age structure).
+- On shinyapps.io, local writes to the cache file do not persist across container restarts.
